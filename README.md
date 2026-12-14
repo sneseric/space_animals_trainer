@@ -1,7 +1,7 @@
 # Space Animals Trainer: a Star Fox PC recomp trainer
 
 A small single-player trainer for **Star Fox** (Nintendo Switch 2) running as the
-**SpaceAnimalsRecomp** PC build, written in C# (WinForms).
+[SpaceAnimalsRecomp](https://github.com/SerenityG4K/SpaceAnimalsRecomp) PC build, written in C# (WinForms).
 It reads and writes the memory of the running game. It never modifies game files.
 
 This repository contains only the trainer's source code. It includes **no game code, assets,
@@ -13,7 +13,7 @@ keys, firmware or save data**, and it does not provide or help you obtain any of
 | --- | --- |
 | Operating system | Windows 10 or 11, 64-bit |
 | .NET Framework | 4.x (already part of Windows) |
-| Game build | SpaceAnimalsRecomp 1.2.0 for Windows, running as `recomp_main.exe` |
+| Game build | [SpaceAnimalsRecomp](https://github.com/SerenityG4K/SpaceAnimalsRecomp) 1.2.0 for Windows, running as `recomp_main.exe` |
 | Game version | Star Fox (Nintendo Switch 2), update 2.0.0 |
 
 Not supported: the Linux build, emulators, consoles, and other game versions.
