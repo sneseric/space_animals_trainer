@@ -85,3 +85,7 @@ You can also click the health number or the hit counter, type a value and press 
 Unofficial fan-made tool for offline single-player use. Not affiliated with, endorsed by or
 sponsored by Nintendo or by the authors of SpaceAnimalsRecomp. All trademarks and game names
 belong to their respective owners (Star Fox is © Nintendo) and are used only to describe compatibility. Use at your own risk.
+
+## License
+
+[MIT](LICENSE). It covers this trainer's code only, not the game or SpaceAnimalsRecomp.
