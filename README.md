@@ -39,7 +39,7 @@ No installer is needed. To build it yourself instead, follow the steps below.
 1. Get the source, either way:
    - **Code > Download ZIP** on this page, then extract it, or
    - `git clone https://github.com/sneseric/space_animals_trainer.git`
-2. Open Command Prompt in the source folder (type `cmd` in the File Explorer address bar).
+2. Open Command Prompt in the source folder.
 3. Run `build.bat`.
 4. When it prints `Built ...`, run `bin\space_animals_trainer.exe`.
 
