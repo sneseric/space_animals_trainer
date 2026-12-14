@@ -1,6 +1,7 @@
-# Space Animals Trainer
+# Space Animals Trainer: a Star Fox PC recomp trainer
 
-A small single-player trainer for the **SpaceAnimalsRecomp** PC build, written in C# (WinForms).
+A small single-player trainer for **Star Fox** (Nintendo Switch 2) running as the
+**SpaceAnimalsRecomp** PC build, written in C# (WinForms).
 It reads and writes the memory of the running game. It never modifies game files.
 
 This repository contains only the trainer's source code. It includes **no game code, assets,
@@ -13,35 +14,44 @@ keys, firmware or save data**, and it does not provide or help you obtain any of
 | Operating system | Windows 10 or 11, 64-bit |
 | .NET Framework | 4.x (already part of Windows) |
 | Game build | SpaceAnimalsRecomp 1.2.0 for Windows, running as `recomp_main.exe` |
-| Game version | Update 2.0.0 |
+| Game version | Star Fox (Nintendo Switch 2), update 2.0.0 |
 
 Not supported: the Linux build, emulators, consoles, and other game versions.
 Other recomp releases have not been tested; memory locations may differ.
 
 ## Prerequisites
 
-1. Your own legally obtained copy of the game.
+1. Your own legally obtained copy of Star Fox for Nintendo Switch 2.
 2. SpaceAnimalsRecomp, obtained and set up separately. It is not part of this repository
    and no support for setting it up is given here.
 3. The game starts and plays correctly without the trainer.
 
-No Visual Studio or .NET SDK is needed.
+## Download
 
-## Build
+Get `space_animals_trainer.exe` from the
+[Releases page](https://github.com/sneseric/space_animals_trainer/releases/latest).
+No installer is needed. To build it yourself instead, follow the steps below.
 
-1. Download or clone this repository.
-2. Run `build.bat`.
-3. The program is created at `bin\space_animals_trainer.exe`.
+## Build from source
 
-The project also includes `space_animals_trainer.sln` for JetBrains Rider or Visual Studio.
+`build.bat` uses the C# compiler that ships with Windows, so no Visual Studio or .NET SDK is needed.
 
-The program is unsigned, so Windows SmartScreen or antivirus software may warn about it,
-as trainers write to another process's memory.
+1. Get the source, either way:
+   - **Code > Download ZIP** on this page, then extract it, or
+   - `git clone https://github.com/sneseric/space_animals_trainer.git`
+2. Open Command Prompt in the source folder (type `cmd` in the File Explorer address bar).
+3. Run `build.bat`.
+4. When it prints `Built ...`, run `bin\space_animals_trainer.exe`.
+
+To rebuild after changing `space_animals_trainer.cs`, close the trainer and run `build.bat` again.
+
+You can also open `space_animals_trainer.sln` in JetBrains Rider or Visual Studio and build it there.
+This needs the .NET Framework 4.8 developer (targeting) pack. The output also goes to `bin\`.
 
 ## Usage
 
 1. Start the game.
-2. Run `bin\space_animals_trainer.exe`. It shows "Game detected" when it finds the game.
+2. Run `space_animals_trainer.exe`. It shows "Game detected" when it finds the game.
 3. Enter a level, then tick the cheats you want. Untick to turn one off.
 
 Ticked boxes are saved to `space_animals_trainer.ini` next to the program.
@@ -74,4 +84,4 @@ You can also click the health number or the hit counter, type a value and press 
 
 Unofficial fan-made tool for offline single-player use. Not affiliated with, endorsed by or
 sponsored by Nintendo or by the authors of SpaceAnimalsRecomp. All trademarks and game names
-belong to their respective owners and are used only to describe compatibility. Use at your own risk.
+belong to their respective owners (Star Fox is © Nintendo) and are used only to describe compatibility. Use at your own risk.
